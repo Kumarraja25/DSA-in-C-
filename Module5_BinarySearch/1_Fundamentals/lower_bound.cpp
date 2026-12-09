@@ -33,5 +33,6 @@ int main(){
     int t;
     cin>>t;
     cout<<"Lower bound: "<<lb(arr,n,t)<<endl;
+    cout<<"Lower bound: "<<lower_bound(arr.begin(),arr.end(),t)-arr.begin()<<endl;
     return 0;
 }
