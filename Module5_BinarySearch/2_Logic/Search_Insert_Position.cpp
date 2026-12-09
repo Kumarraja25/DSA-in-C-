@@ -3,7 +3,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int lb(vector<int> &a,int size,int p){
+int SIP(vector<int> &a,int size,int p){
     int low=0,high=size-1;
     int ans=size;
     while(low<=high){
@@ -34,7 +34,7 @@ int main(){
     cout<<"Enter the target: ";
     int t;
     cin>>t;
-    cout<<"Lower bound: "<<lb(arr,n,t)<<endl;
-    cout<<"Lower bound: "<<lower_bound(arr.begin(),arr.end(),t)-arr.begin()<<endl;
+    cout<<"Search Index: "<<SIP(arr,n,t)<<endl;
+    cout<<"Search Index: "<<lower_bound(arr.begin(),arr.end(),t)-arr.begin()<<endl;
     return 0;
 }
