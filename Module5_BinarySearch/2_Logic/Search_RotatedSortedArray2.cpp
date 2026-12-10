@@ -46,6 +46,8 @@ int main(){
     cout<<"Enter the target: ";
     int t;
     cin>>t;
-    cout<<"Index: "<<S(arr,t)<<endl;
+    if(S(arr,t))
+        cout<<"Exist"<<endl;
+    else cout<<"Doesn't exist."<<endl;
     return 0;
 }
