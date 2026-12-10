@@ -1,4 +1,4 @@
-// similar to finding lower bound
+
 
 #include <bits/stdc++.h>
 using namespace std;
