@@ -79,6 +79,6 @@ int main(){
     cout<<"Enter the target: ";
     int t;
     cin>>t;
-    cout<<"First: "<<fl(arr,t).first<<" Last: "<<fl(arr,t).second<<endl;
+    cout<<"First: "<<BS(arr,t).first<<" Last: "<<BS(arr,t).second<<endl;
     return 0;
 }
