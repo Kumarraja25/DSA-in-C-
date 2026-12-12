@@ -8,6 +8,10 @@ int fmin(vector<int> &a){
     int low=0,high=a.size()-1;
     while(low<=high){
         int mid=low+(high-low)/2;
+        if(a[low]<=a[high]){
+            ans=a[low];
+            break;
+        } 
         if(a[low]<=a[mid]){
             ans=min(a[low],ans);
             low=mid+1;
